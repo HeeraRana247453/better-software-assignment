@@ -1,0 +1,37 @@
+# Node dependencies
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Byte-compiled
+*.sqlite3
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# Vite cache
+frontend/.vite/
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+
+# Docker artifacts
+*.tar
